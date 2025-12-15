@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Détails du bien - ImmoPlus</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dark-theme">
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">ImmoPlus</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <button id="themeBtn" class="btn btn-light btn-sm rounded-circle">🌞</button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- DETAIL BIEN -->
+    <section class="container my-5">
+        <div class="row">
+            <div class="col-md-6">
+                <img src="https://placehold.co/600x400" class="img-fluid rounded" alt="Maison">
+            </div>
+            <div class="col-md-6">
+                <h2>Villa moderne à Abidjan</h2>
+                <h4 class="text-primary mt-3">Prix : 120 000 000 FCFA</h4>
+                <p class="mt-3">
+                    Superbe villa de 3 chambres, salon spacieux, cuisine équipée, jardin et piscine. Située dans un
+                    quartier calme et sécurisé d’Abidjan.
+                </p>
+                <ul>
+                    <li>3 chambres</li>
+                    <li>2 salles de bain</li>
+                    <li>Piscine</li>
+                    <li>Jardin</li>
+                </ul>
+                <a href="index.html" class="btn btn-primary mt-3">Retour à l’accueil</a>
+            </div>
+        </div>
+    </section>
+    <!-- BIENS MÊME CATÉGORIE -->
+    <section class="container my-5">
+        <h3 class="mb-4">Biens similaires</h3>
+        <div class="row" id="related-properties">
+            <!-- Les cartes seront injectées ici par JS -->
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-primary text-white text-center p-3">
+        © 2025 ImmoPlus – Tous droits réservés
+    </footer>
+
+    <!-- JS Bootstrap + thème -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

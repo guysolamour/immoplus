@@ -1,0 +1,105 @@
+.hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url("https://placehold.co/1600x600");
+    background-size: cover;
+    background-position: center;
+    padding: 100px 0;
+}
+
+.card {
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* THEME SOMBRE */
+.dark-theme {
+    background-color: #121212;
+    color: #ffffff;
+}
+
+.dark-theme .navbar {
+    background-color: #1f1f1f !important;
+}
+
+.dark-theme .card {
+    background-color: #1e1e1e;
+    color: #ffffff;
+}
+
+.dark-theme .bg-light {
+    background-color: #1a1a1a !important;
+}
+
+.dark-theme footer {
+    background-color: #1f1f1f !important;
+}
+
+/* ===== AMÉLIORATIONS MOBILE ===== */
+@media (max-width: 768px) {
+
+    /* Texte plus lisible */
+    body {
+        font-size: 16px;
+    }
+
+    /* Bannière */
+    .hero {
+        padding: 60px 20px;
+    }
+
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    /* Cartes biens */
+    .card {
+        margin-bottom: 20px;
+    }
+
+    /* Bouton thème plus grand (tactile) */
+    #themeBtn {
+        width: 44px;
+        height: 44px;
+        font-size: 1.2rem;
+    }
+
+    /* Navbar sombre mobile */
+    .dark-theme .navbar {
+        background-color: #000000 !important;
+    }
+
+    /* Inputs formulaire */
+    input,
+    textarea {
+        font-size: 16px;
+    }
+}
+
+/* Boutons Bootstrap en sombre */
+.dark-theme .btn-primary {
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+}
+
+.dark-theme .btn-light {
+    background-color: #f1f1f1;
+    color: #000;
+}
+
+/* Champs formulaire */
+.dark-theme .form-control {
+    background-color: #1e1e1e;
+    color: #ffffff;
+    border: 1px solid #444;
+}
+
+.dark-theme .form-control::placeholder {
+    color: #bbbbbb;
+}
